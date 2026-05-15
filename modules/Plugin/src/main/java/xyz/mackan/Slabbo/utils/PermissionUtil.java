@@ -9,7 +9,7 @@ public class PermissionUtil {
 	public static int getLimit (Player player) {
 		Set<PermissionAttachmentInfo> perms = player.getEffectivePermissions();
 
-		int limit = 0;
+		int limit = Integer.MAX_VALUE;
 
 		for (PermissionAttachmentInfo perm : perms) {
 			if (!perm.getPermission().startsWith("slabbo.limit.")) continue;
